@@ -7,4 +7,4 @@ I will only be documenting stuff that is related to how use the normal and spec 
 for your mapping do as you always have done it, and create normal shaders as before.
 When your map is done, working and all this is how you go further:
 
-first of all in your pk3 you need to add another folder called ##materials
+first of all in your pk3 you need to add another folder called #materials#
