@@ -9,6 +9,9 @@ When your map is done, working and all this is how you go further:
 
 first of all in your pk3 you need to add another folder called **materials**.
 
+In **materials** folder is where your normalmapping shaders go, this is where ETLegacy will look for them in renderer2.
+
+
 ***MORE TO COME***
 
 # UNDER CONSTRUCTION
